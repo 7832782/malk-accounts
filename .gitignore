@@ -1,0 +1,23 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+
+# Local SDK / IDE / secrets
+local.properties
+.provision/
+.idea/
+*.iml
+.DS_Store
+
+# Build artifacts
+*.apk
+*.aab
+
+# Local helper scripts & scratch files
+/tools/
+/final_record.png
+/g_*.png
+/提示词-*.md
